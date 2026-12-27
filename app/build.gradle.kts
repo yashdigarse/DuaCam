@@ -5,7 +5,11 @@ plugins {
 
 android {
     namespace = "com.duocam.app"
-    compileSdk = 37
+    compileSdk {
+        version = release(37) {
+            minorApiLevel = 2
+        }
+    }
     defaultConfig {
         applicationId = "com.duocam.app"
         minSdk = 29          // scoped storage + thermal API
